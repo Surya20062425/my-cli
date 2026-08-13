@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: surya-cli-dev
+Version: 0.1.0
+Summary: Universally creates a folder named surya
+Requires-Python: >=3.7
+Requires-Dist: typer>=0.9.0
+Requires-Dist: rich>=13.0.0
